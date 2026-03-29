@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhosh Motors</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2>Santhosh Motors</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <div class="hero-content">
+    <h1>Reliable Bike Service You Can Trust</h1>
+    <p>Fast • Affordable • Expert Mechanic in Hyderabad</p>
+
+    <div class="hero-buttons">
+      <a href="tel:+918977747115" class="btn">📞 Call Now</a>
+      <button class="btn red" onclick="openPopup()">🚀 Book Service</button>
+    </div>
+  </div>
+
+</section>
+<section class="highlights">
+  <div>⚡ Fast Service</div>
+  <div>💰 Affordable Prices</div>
+  <div>🛠 Expert Mechanic</div>
+  <div>⭐ Trusted by Customers</div>
+</section>
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="cards">
+
+    <div class="card" onclick="openService('General Service', 'Complete bike inspection, cleaning, tuning, and maintenance for smooth performance.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScxT11MGjuwJhtADaQPZ0lVw5Gv6737tuhBw&s')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScxT11MGjuwJhtADaQPZ0lVw5Gv6737tuhBw&s">
+      <h3>General Service</h3>
+    </div>
+
+    <div class="card" onclick="openService('Engine Repair', 'Advanced engine diagnostics and repair to restore power and performance.', 'https://thumbs.dreamstime.com/b/motorcycle-engine-repair-26946118.jpg')">
+      <img src="https://thumbs.dreamstime.com/b/motorcycle-engine-repair-26946118.jpg">
+      <h3>Engine Repair</h3>
+    </div>
+
+    <div class="card" onclick="openService('Oil Change', 'High-quality engine oil replacement to increase engine life and efficiency.', 'https://www.rhinousainc.com/cdn/shop/articles/How-often-to-change-motorcycle-oil_de6ea9e0-cf19-4160-8124-1fe847c6e855.jpg')">
+      <img src="https://www.rhinousainc.com/cdn/shop/articles/How-often-to-change-motorcycle-oil_de6ea9e0-cf19-4160-8124-1fe847c6e855.jpg">
+      <h3>Oil Change</h3>
+    </div>
+
+    <div class="card" onclick="openService('Brake Repair', 'Brake inspection, pad replacement, and safety checks for better control.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe880DTeMAhTYV9babNR1P-njR9VpV8t2BQA&s')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe880DTeMAhTYV9babNR1P-njR9VpV8t2BQA&s">
+      <h3>Brake Repair</h3>
+    </div>
+
+    <div class="card" onclick="openService('Electrical Work', 'Complete electrical diagnostics, wiring fixes, and battery solutions.', 'https://content3.jdmagicbox.com/v2/comp/chennai/g4/044pxx44.xx44.210817131546.s8g4/catalogue/two-wheeler-wiring-works-puzhal-chennai-two-wheeler-repair-and-services-m5g1s5cgjo.jpg')">
+      <img src="https://content3.jdmagicbox.com/v2/comp/chennai/g4/044pxx44.xx44.210817131546.s8g4/catalogue/two-wheeler-wiring-works-puzhal-chennai-two-wheeler-repair-and-services-m5g1s5cgjo.jpg">
+      <h3>Electrical Work</h3>
+    </div>
+
+    <div class="card" onclick="openService('Emergency Repair', 'Quick roadside or urgent repairs to get you back on road fast.', 'https://bikepromech.in/wp-content/uploads/2025/03/Best-Bike-Service-in-Dehradun.jpg')">
+      <img src="https://bikepromech.in/wp-content/uploads/2025/03/Best-Bike-Service-in-Dehradun.jpg">
+      <h3>Emergency Repair</h3>
+    </div>
+
+  </div>
+</section>
+<div id="servicePopup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeService()">×</span>
+
+    <img id="serviceImg" style="width:100%; border-radius:10px; margin-bottom:10px;">
+    <h2 id="serviceTitle"></h2>
+    <p id="serviceDesc"></p>
+
+  </div>
+</div>
+<!-- ABOUT -->
+<section id="about" class="about">
+
+  <div class="about-container">
+
+    <!-- IMAGE SLIDER -->
+    <div class="about-img">
+      <img id="slider" src="https://lh3.googleusercontent.com/p/AF1QipMixS_dt5vRWyB9a3xJKdhLauuFQmOYYhtiI75U=w600-h400" />
+    </div>
+
+    <!-- CONTENT -->
+    <div class="about-content">
+      <h2>About Santhosh Motors</h2>
+
+      <p>
+        Welcome to <strong>Santhosh Motors</strong>, your trusted bike repair and service center in Hyderabad. 
+        Located near Raghava Function Hall, Nizampet, we have been providing reliable and affordable two-wheeler 
+        services to our local community.
+      </p>
+
+      <p>
+        With years of hands-on experience, we specialize in everything from general servicing to complex engine repairs. 
+        Our goal is simple — to keep your bike running smoothly, safely, and efficiently.
+      </p>
+
+      <p>
+        We take pride in our honest work, quick turnaround time, and customer-first approach. Whether it's a small issue 
+        or a major repair, every bike is handled with care and expertise.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <div class="why-us">
+    <h2>Why Choose Us</h2>
+
+    <div class="why-cards">
+
+      <div class="why-card">
+        <h3>⚡ Fast Service</h3>
+        <p>Quick repairs with minimal waiting time.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>💰 Affordable Pricing</h3>
+        <p>No hidden charges. Best value for money.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>🛠 Skilled Mechanic</h3>
+        <p>Experienced handling of all bike models.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>⭐ Trusted by Customers</h3>
+        <p>Strong local reputation in Nizampet area.</p>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 +91 89777 47115</p>
+  <iframe src="https://www.google.com/maps?q=Santhosh+Motors+Hyderabad&output=embed"></iframe>
+</section>
+
+<!-- BOOKING POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup()">×</span>
+    <h2>Book Service</h2>
+
+    <form id="bookingForm">
+      <input type="text" placeholder="Name" required>
+      <input type="tel" placeholder="Phone" required>
+      <input type="text" placeholder="Bike Model" required>
+      <input type="text" placeholder="Issue" required>
+      <input type="date" required>
+      <button type="submit">Submit</button>
+    </form>
+
+  </div>
+</div>
+
+<!-- FLOAT BUTTON -->
+<a href="https://wa.me/918977747115" class="float">💬</a>
+
+<footer>
+  <p>© 2026 Santhosh Motors</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
